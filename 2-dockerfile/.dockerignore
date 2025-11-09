@@ -1,0 +1,35 @@
+# Node.js
+node_modules
+dist
+npm-debug.log
+.env
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+venv/
+*.env
+
+# Java / Maven / Gradle
+target/
+build/
+*.class
+*.jar
+*.war
+*.log
+
+# Rust
+target/
+Cargo.lock
+
+# Git e controle de versão
+.git
+.gitignore
+
+# Logs e temporários
+*.log
+*.tmp
+*.swp
+.DS_Store
